@@ -3,7 +3,7 @@
 # Hi, I'm Karthick 👋
 
 ### **Software Developer with 3.5 Years of Experience**
-Building full-stack web applications with **React, Next.js, Node.js, and MongoDB**—focused on clean UI architecture and reliable APIs.  
+Building full-stack web applications with **React, Next.js, Node.js,ExpressJS, and MongoDB**—focused on clean UI architecture and reliable APIs.  
 Currently exploring **AI integration, LangChain workflows, and tool calling** to ship smarter, agentic products.
 
 <br />
